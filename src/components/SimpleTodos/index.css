@@ -1,0 +1,18 @@
+/* Write your CSS here */
+.bg {
+  background-color: #ffc2a0;
+  background-size: cover;
+  height: 100vh;
+}
+.inner {
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.heading {
+  font-family: 'Roboto';
+  color: #ff8542;
+  font-size: 30px;
+}
